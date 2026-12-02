@@ -182,23 +182,44 @@ def load_stock_meta():
 import pandas as pd  # noqa: E402
 
 
+class RateLimited(requests.RequestException):
+    """明确的限流响应，区别于单吧请求/解析失败。"""
+
+
 def fetch_bar(code, pages=1, timeout=10, retries=2):
-    """抓单个吧前 N 页帖子（每页约 80 条），反爬空壳页退避重试"""
+    """抓单个吧前 N 页；限流退避，合法空列表与抓取失败分开。"""
     rows = []
+    fetched = False
     for p in range(1, pages + 1):
         url = f'https://guba.eastmoney.com/list,{code}_{p}.html'
-        for attempt in range(retries + 1):
-            r = requests.get(url, headers=HEADERS, timeout=timeout)
-            m = re.search(r'var article_list=(\{.*?\});', r.text, re.S)
-            if m:
-                rows += json.loads(m.group(1)).get('re') or []
-                break
-            if attempt < retries:
+        try:
+            for attempt in range(retries + 1):
+                r = requests.get(url, headers=HEADERS, timeout=timeout)
+                limited = r.status_code in (403, 429)
+                if not limited:
+                    r.raise_for_status()
+                    m = re.search(r'var\s+article_list\s*=\s*(\{.*?\})\s*;', r.text, re.S)
+                    if m:
+                        data = json.loads(m.group(1))
+                        if not isinstance(data, dict) or not isinstance(data.get('re'), list):
+                            raise ValueError(f'{code} p{p} article_list.re 非列表')
+                        rows += data['re']
+                        fetched = True
+                        break
+                    # 已知反爬回包约 2.8KB；普通缺字段页面不推断为 IP 限流。
+                    limited = 2000 <= len(r.content) <= 4096
+                    if not limited:
+                        raise ValueError(f'{code} p{p} 缺少 article_list')
+                if attempt == retries:
+                    raise RateLimited(f'{code} p{p} HTTP {r.status_code} / 反爬空壳页')
                 wait = 45 * (attempt + 1)
-                print(f'  [warn] {code} p{p} 反爬空壳页，{wait}s 后重试')
+                print(f'  [warn] {code} p{p} 限流，{wait}s 后重试')
                 time.sleep(wait)
-            else:
-                print(f'  [warn] {code} p{p} 仍无 article_list，放弃本页')
+        except (requests.RequestException, ValueError) as e:
+            if not fetched:
+                raise
+            print(f'  [warn] {code} p{p} 失败，保留已抓页面: {e}')
+            break
         time.sleep(2.5 + random.random() * 1.5)  # 礼貌间隔（限流敏感）
     return rows
 
@@ -306,7 +327,7 @@ def aggregate(code, rows, since_hours=24):
             unknown.append(t)
     hot = sorted(posts, key=lambda p: p['click'] + p['comment'] * 5, reverse=True)[:3]
     return {
-        'code': code,
+        'code': code, 'data_at': now.strftime('%Y-%m-%d %H:%M'),
         'posts_24h': len(posts),
         'clicks_24h': sum(p['click'] for p in posts),
         'comments_24h': sum(p['comment'] for p in posts),
@@ -345,7 +366,7 @@ def fallback_from_snapshot(code):
         'hot_posts': [{'title': hot1, 'url': hot_url, 'click': 0, 'comment': 0}] if hot1 else
                      [{'title': '', 'url': f'https://guba.eastmoney.com/list,{code}_1.html', 'click': 0, 'comment': 0}],
         'stances': {k: 0 for k in STANCE_LABEL}, 'stance_unknown': [], 'stance_titles': [],
-        'stale': True, 'stale_ts': r['ts'],
+        'stale': True, 'stale_ts': r['ts'], 'data_at': r['ts'],
     }
 
 
@@ -526,30 +547,34 @@ def main():
     meta = load_stock_meta()
     agg_list = []
     stale_n = 0
-    blocked = 0  # 连续全失败计数：≥2 判定 IP 被封，跳过剩余抓取直接降级
+    blocked = 0  # 仅统计连续明确限流；冷却后仍探测下一只，不永久跳过
     for i, code in enumerate(WATCHLIST):
         if i:
             time.sleep(1.5 + random.random() * 2)  # 吧间歇，防连抓触发限流
+        if blocked >= 2:
+            wait = min(45 * (blocked - 1), 180)
+            print(f'[note] 连续限流，{wait}s 后探测下一只')
+            time.sleep(wait)
         print(f'爬取 {code} ...')
-        rows = [] if blocked >= 2 else fetch_bar(code, pages=args.pages)
-        if not rows:
-            blocked += 1
-            if blocked == 2:
-                print('[note] 连续 2 只全失败，判定 IP 被限流，剩余股票直接走降级')
+        try:
+            rows = fetch_bar(code, pages=args.pages, retries=0 if blocked >= 2 else 2)
+        except (requests.RequestException, ValueError) as e:
+            blocked = blocked + 1 if isinstance(e, RateLimited) else 0
+            print(f'  [warn] {code} 抓取失败: {e}')
             fb = fallback_from_snapshot(code)
             if fb:
                 agg_list.append(fb)
                 stale_n += 1
-                print(f'  [stale] {code} 反爬降级，用 {fb["stale_ts"]} 快照')
+                print(f'  [stale] {code} 抓取降级，用 {fb["stale_ts"]} 快照')
             else:
                 print(f'  [skip] {code} 无数据且无历史')
             continue
         a = aggregate(code, rows)
         agg_list.append(a)
-        blocked = 0  # 抓到数据即复位封禁计数
+        blocked = 0  # 有效响应（包括空列表）即复位限流计数
         print(f"  24h 帖 {a['posts_24h']} | 阅读 {a['clicks_24h']} | {a['sentiment']} | 关键词 {a['keywords'][:3]}")
     if stale_n:
-        print(f'[note] {stale_n}/{len(WATCHLIST)} 只走反爬降级（限流冷却后重跑即刷新）')
+        print(f'[note] {stale_n}/{len(WATCHLIST)} 只使用旧快照（抓取失败，源日期见 stale_ts）')
 
     consensus = build_consensus(agg_list, meta)
     with open(CONSENSUS_JSON, 'w', encoding='utf-8') as f:
