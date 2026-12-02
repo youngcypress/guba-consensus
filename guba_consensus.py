@@ -122,23 +122,30 @@ def llm_classify_stances(titles):
         body = {'model': 'Qwen/Qwen2.5-7B-Instruct',
                 'messages': [{'role': 'user', 'content': prompt}],
                 'temperature': 0, 'max_tokens': 400}
-        try:
-            req = urllib.request.Request('https://api.siliconflow.cn/v1/chat/completions',
-                                         data=json.dumps(body).encode('utf-8'), method='POST',
-                                         headers={'content-type': 'application/json',
-                                                  'authorization': 'Bearer ' + sf_key})
-            with urllib.request.urlopen(req, timeout=60) as r:
-                data = json.loads(r.read().decode('utf-8'))
-            content = (data.get('choices') or [{}])[0].get('message', {}).get('content') or ''
-            m = re.search(r'\[.*\]', content, re.S)
-            arr = json.loads(m.group(0)) if m else []
-            inv = {v: k for k, v in STANCE_LABEL.items()}
-            for t, s in zip(batch, arr):
-                st = inv.get(str(s).strip())
-                if st:
-                    cache[t] = st
-        except Exception as e:
-            print(f'  [llm] 立场分类批次失败: {e}')
+        # 429/超时退避重试（12-02：免费档限流连环429致coverage缺口，失败批次不重试是缺口主因）
+        for attempt in range(3):
+            try:
+                req = urllib.request.Request('https://api.siliconflow.cn/v1/chat/completions',
+                                             data=json.dumps(body).encode('utf-8'), method='POST',
+                                             headers={'content-type': 'application/json',
+                                                      'authorization': 'Bearer ' + sf_key})
+                with urllib.request.urlopen(req, timeout=60) as r:
+                    data = json.loads(r.read().decode('utf-8'))
+                content = (data.get('choices') or [{}])[0].get('message', {}).get('content') or ''
+                m = re.search(r'\[.*\]', content, re.S)
+                arr = json.loads(m.group(0)) if m else []
+                inv = {v: k for k, v in STANCE_LABEL.items()}
+                for t, s in zip(batch, arr):
+                    st = inv.get(str(s).strip())
+                    if st:
+                        cache[t] = st
+                break
+            except Exception as e:
+                if attempt < 2 and ('429' in str(e) or 'timed out' in str(e) or 'Timeout' in str(e)):
+                    time.sleep(15 * (attempt + 1))
+                    continue
+                print(f'  [llm] 立场分类批次失败: {e}')
+                break
         time.sleep(0.5)
     json.dump(cache, open(STANCE_CACHE, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     return {t: cache[t] for t in titles if t in cache}
@@ -576,6 +583,11 @@ def main():
     if stale_n:
         print(f'[note] {stale_n}/{len(WATCHLIST)} 只使用旧快照（抓取失败，源日期见 stale_ts）')
 
+    # 防呆：全部降级(fallback快照立场全0)会把 market 面板清零——宁可不更新也不毁好数据
+    # (12-02 实测：20:05 补跑触发限流 55/55 降级，覆盖掉 15:51 的好面板)
+    if agg_list and stale_n == len(agg_list):
+        print(f'[abort] {stale_n}/{len(agg_list)} 全部降级(抓取全失败)，保留现有 consensus_latest.json 不覆盖')
+        return
     consensus = build_consensus(agg_list, meta)
     with open(CONSENSUS_JSON, 'w', encoding='utf-8') as f:
         json.dump(consensus, f, ensure_ascii=False, indent=1)
