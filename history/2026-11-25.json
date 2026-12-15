@@ -1,0 +1,3349 @@
+{
+ "generated_at": "2026-11-25 08:37",
+ "window_hours": 24,
+ "market": {
+  "buy": 0,
+  "sell": 0,
+  "hold": 0,
+  "watch": 0,
+  "unknown": 0,
+  "total": 0,
+  "coverage": 0,
+  "net_force": 0.0,
+  "heat_level": "中性",
+  "pct": {
+   "买入": 0,
+   "卖出": 0,
+   "持有": 0,
+   "观望": 0
+  }
+ },
+ "stocks": [
+  {
+   "code": "300308",
+   "posts_24h": 78,
+   "clicks_24h": 396061,
+   "comments_24h": 1090,
+   "authors": null,
+   "bull": 18,
+   "bear": 2,
+   "sentiment": "偏多",
+   "keywords": [
+    "伟达",
+    "黄仁勋",
+    "科技",
+    "暴涨",
+    "大涨"
+   ],
+   "hot_posts": [
+    {
+     "title": "一觉醒来天塌了又亮了！黄仁勋官宣回归，明天A股这条线要炸！",
+     "url": "https://guba.eastmoney.com/news,300308,1800158704.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "中际旭创",
+   "industry": "通信",
+   "post_mom": 0.0,
+   "score_agree": 90,
+   "score_breadth": 100,
+   "score_surge": 51,
+   "consensus_score": 80,
+   "rank": 1,
+   "rank_engagement": 2,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "002230",
+   "posts_24h": 77,
+   "clicks_24h": 31083,
+   "comments_24h": 91,
+   "authors": null,
+   "bull": 17,
+   "bear": 2,
+   "sentiment": "偏多",
+   "keywords": [
+    "AI",
+    "机器人",
+    "应用",
+    "什么"
+   ],
+   "hot_posts": [
+    {
+     "title": "黄仁勋回归英伟达盘前大涨",
+     "url": "https://guba.eastmoney.com/news,002230,1800169127.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "科大讯飞",
+   "industry": "计算机",
+   "post_mom": 0.0,
+   "score_agree": 89,
+   "score_breadth": 95,
+   "score_surge": 51,
+   "consensus_score": 78,
+   "rank": 2,
+   "rank_engagement": 26,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "300502",
+   "posts_24h": 77,
+   "clicks_24h": 425369,
+   "comments_24h": 1205,
+   "authors": null,
+   "bull": 17,
+   "bear": 3,
+   "sentiment": "偏多",
+   "keywords": [
+    "伟达",
+    "黄仁勋",
+    "回归",
+    "大家",
+    "大涨"
+   ],
+   "hot_posts": [
+    {
+     "title": "黄仁勋回归英伟达暴涨，明天A股哪些板块和个股起飞！！！",
+     "url": "https://guba.eastmoney.com/news,300502,1800149257.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "新易盛",
+   "industry": "通信",
+   "post_mom": 0.0,
+   "score_agree": 85,
+   "score_breadth": 95,
+   "score_surge": 51,
+   "consensus_score": 77,
+   "rank": 3,
+   "rank_engagement": 1,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "601899",
+   "posts_24h": 75,
+   "clicks_24h": 75341,
+   "comments_24h": 137,
+   "authors": null,
+   "bull": 16,
+   "bear": 2,
+   "sentiment": "偏多",
+   "keywords": [
+    "黄金",
+    "上涨",
+    "涨停"
+   ],
+   "hot_posts": [
+    {
+     "title": "李大霄：本轮黄金波动的原因！应很多人要求让我谈黄金！",
+     "url": "https://guba.eastmoney.com/news,601899,1800115096.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "紫金矿业",
+   "industry": "有色金属",
+   "post_mom": 0.0,
+   "score_agree": 89,
+   "score_breadth": 89,
+   "score_surge": 51,
+   "consensus_score": 76,
+   "rank": 4,
+   "rank_engagement": 10,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "600588",
+   "posts_24h": 75,
+   "clicks_24h": 4416,
+   "comments_24h": 61,
+   "authors": null,
+   "bull": 11,
+   "bear": 2,
+   "sentiment": "偏多",
+   "keywords": [
+    "板块",
+    "怎么",
+    "涨停",
+    "历史"
+   ],
+   "hot_posts": [
+    {
+     "title": "目标价:5-6块这价位已经很保守了，用友这个亏损根本看不到扭转希望，无论是公司本",
+     "url": "https://guba.eastmoney.com/news,600588,1800063166.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "用友网络",
+   "industry": "计算机",
+   "post_mom": 0.0,
+   "score_agree": 85,
+   "score_breadth": 89,
+   "score_surge": 51,
+   "consensus_score": 75,
+   "rank": 5,
+   "rank_engagement": 51,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "000725",
+   "posts_24h": 74,
+   "clicks_24h": 89955,
+   "comments_24h": 225,
+   "authors": null,
+   "bull": 21,
+   "bear": 1,
+   "sentiment": "偏多",
+   "keywords": [
+    "涨停",
+    "个点",
+    "伟达",
+    "康宁"
+   ],
+   "hot_posts": [
+    {
+     "title": "11月23号暗盘资金抢筹前10名单#暗盘#京东方a#新易盛#中际旭创#入市需谨慎投资有风险",
+     "url": "https://guba.eastmoney.com/news,000725,1800128657.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "京东方A",
+   "industry": "电子",
+   "post_mom": 0.0,
+   "score_agree": 95,
+   "score_breadth": 81,
+   "score_surge": 51,
+   "consensus_score": 74,
+   "rank": 6,
+   "rank_engagement": 9,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "002371",
+   "posts_24h": 77,
+   "clicks_24h": 26152,
+   "comments_24h": 219,
+   "authors": null,
+   "bull": 23,
+   "bear": 9,
+   "sentiment": "偏多",
+   "keywords": [
+    "国产",
+    "设备",
+    "替代",
+    "伟达"
+   ],
+   "hot_posts": [
+    {
+     "title": "特朗普想只卖落后芯片给我们？一句话点透半导体这条主线逻辑",
+     "url": "https://guba.eastmoney.com/news,002371,1800100572.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "北方华创",
+   "industry": "电子",
+   "post_mom": 0.0,
+   "score_agree": 72,
+   "score_breadth": 95,
+   "score_surge": 51,
+   "consensus_score": 74,
+   "rank": 7,
+   "rank_engagement": 28,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "600031",
+   "posts_24h": 77,
+   "clicks_24h": 9727,
+   "comments_24h": 122,
+   "authors": null,
+   "bull": 7,
+   "bear": 3,
+   "sentiment": "偏多",
+   "keywords": [
+    "板块",
+    "恶心",
+    "大盘"
+   ],
+   "hot_posts": [
+    {
+     "title": "盘前观察：特变电工丨新奥股份丨中微公司",
+     "url": "https://guba.eastmoney.com/news,600031,1799619775.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "三一重工",
+   "industry": "机械设备",
+   "post_mom": 0.0,
+   "score_agree": 70,
+   "score_breadth": 95,
+   "score_surge": 51,
+   "consensus_score": 73,
+   "rank": 8,
+   "rank_engagement": 46,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "300059",
+   "posts_24h": 74,
+   "clicks_24h": 46318,
+   "comments_24h": 387,
+   "authors": null,
+   "bull": 12,
+   "bear": 2,
+   "sentiment": "偏多",
+   "keywords": [
+    "科技",
+    "券商",
+    "证券",
+    "科技股",
+    "反弹"
+   ],
+   "hot_posts": [
+    {
+     "title": "新易盛早盘没让我失望，东方财富、超声电子也等到了机会",
+     "url": "https://guba.eastmoney.com/news,300059,1799893379.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "东方财富",
+   "industry": "非银金融",
+   "post_mom": 0.0,
+   "score_agree": 86,
+   "score_breadth": 81,
+   "score_surge": 51,
+   "consensus_score": 72,
+   "rank": 9,
+   "rank_engagement": 17,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "300274",
+   "posts_24h": 74,
+   "clicks_24h": 46256,
+   "comments_24h": 179,
+   "authors": null,
+   "bull": 21,
+   "bear": 3,
+   "sentiment": "偏多",
+   "keywords": [
+    "大涨",
+    "储能",
+    "科技"
+   ],
+   "hot_posts": [
+    {
+     "title": "回购、调整募投计划，光伏向确定性要增长",
+     "url": "https://guba.eastmoney.com/news,300274,1800125291.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "阳光电源",
+   "industry": "电力设备",
+   "post_mom": 0.0,
+   "score_agree": 88,
+   "score_breadth": 81,
+   "score_surge": 51,
+   "consensus_score": 72,
+   "rank": 10,
+   "rank_engagement": 18,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "600547",
+   "posts_24h": 74,
+   "clicks_24h": 141405,
+   "comments_24h": 151,
+   "authors": null,
+   "bull": 11,
+   "bear": 2,
+   "sentiment": "偏多",
+   "keywords": [
+    "金价",
+    "国际",
+    "万元"
+   ],
+   "hot_posts": [
+    {
+     "title": "李大霄：本轮黄金波动的原因！应很多人要求让我谈黄金！",
+     "url": "https://guba.eastmoney.com/news,600547,1800115096.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "山东黄金",
+   "industry": "有色金属",
+   "post_mom": 0.0,
+   "score_agree": 85,
+   "score_breadth": 81,
+   "score_surge": 51,
+   "consensus_score": 72,
+   "rank": 11,
+   "rank_engagement": 4,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "002475",
+   "posts_24h": 73,
+   "clicks_24h": 23035,
+   "comments_24h": 96,
+   "authors": null,
+   "bull": 12,
+   "bear": 0,
+   "sentiment": "偏多",
+   "keywords": [
+    "个点",
+    "回购",
+    "亿元"
+   ],
+   "hot_posts": [
+    {
+     "title": "DeepSeek组局十万亿中国AI生态天团",
+     "url": "https://guba.eastmoney.com/news,002475,1800121966.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "立讯精密",
+   "industry": "电子",
+   "post_mom": 0.0,
+   "score_agree": 100,
+   "score_breadth": 69,
+   "score_surge": 51,
+   "consensus_score": 70,
+   "rank": 12,
+   "rank_engagement": 33,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "600030",
+   "posts_24h": 74,
+   "clicks_24h": 42708,
+   "comments_24h": 209,
+   "authors": null,
+   "bull": 18,
+   "bear": 6,
+   "sentiment": "偏多",
+   "keywords": [
+    "科技",
+    "券商",
+    "大涨",
+    "指数"
+   ],
+   "hot_posts": [
+    {
+     "title": "创业板拟引入做市商制度！哪些券商有望抢先“入场”？",
+     "url": "https://guba.eastmoney.com/news,600030,1800079607.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "中信证券",
+   "industry": "非银金融",
+   "post_mom": 0.0,
+   "score_agree": 75,
+   "score_breadth": 81,
+   "score_surge": 51,
+   "consensus_score": 69,
+   "rank": 13,
+   "rank_engagement": 19,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "000063",
+   "posts_24h": 73,
+   "clicks_24h": 69973,
+   "comments_24h": 283,
+   "authors": null,
+   "bull": 18,
+   "bear": 1,
+   "sentiment": "偏多",
+   "keywords": [
+    "伟达",
+    "涨停",
+    "国银金租"
+   ],
+   "hot_posts": [
+    {
+     "title": "AI芯片供应链收紧 国产超节点迎发展机遇窗口",
+     "url": "https://guba.eastmoney.com/news,000063,1800191963.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "中兴通讯",
+   "industry": "通信",
+   "post_mom": 0.0,
+   "score_agree": 95,
+   "score_breadth": 69,
+   "score_surge": 51,
+   "consensus_score": 69,
+   "rank": 14,
+   "rank_engagement": 11,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "601728",
+   "posts_24h": 74,
+   "clicks_24h": 65809,
+   "comments_24h": 184,
+   "authors": null,
+   "bull": 7,
+   "bear": 3,
+   "sentiment": "偏多",
+   "keywords": [
+    "尾盘",
+    "个点",
+    "大跌",
+    "生态"
+   ],
+   "hot_posts": [
+    {
+     "title": "AI芯片供应链收紧 国产超节点迎发展机遇窗口",
+     "url": "https://guba.eastmoney.com/news,601728,1800191963.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "中国电信",
+   "industry": "通信",
+   "post_mom": 0.0,
+   "score_agree": 70,
+   "score_breadth": 81,
+   "score_surge": 51,
+   "consensus_score": 68,
+   "rank": 15,
+   "rank_engagement": 12,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "601318",
+   "posts_24h": 75,
+   "clicks_24h": 24661,
+   "comments_24h": 173,
+   "authors": null,
+   "bull": 12,
+   "bear": 13,
+   "sentiment": "中性",
+   "keywords": [
+    "科技",
+    "跌停",
+    "继续"
+   ],
+   "hot_posts": [
+    {
+     "title": "首批18只主动ETF上市 持仓股明细曝光 茅台成第一大重仓股",
+     "url": "https://guba.eastmoney.com/news,601318,1799914595.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "中国平安",
+   "industry": "非银金融",
+   "post_mom": 0.0,
+   "score_agree": 52,
+   "score_breadth": 89,
+   "score_surge": 51,
+   "consensus_score": 66,
+   "rank": 16,
+   "rank_engagement": 31,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "000001",
+   "posts_24h": 73,
+   "clicks_24h": 10485,
+   "comments_24h": 154,
+   "authors": null,
+   "bull": 11,
+   "bear": 3,
+   "sentiment": "偏多",
+   "keywords": [
+    "AI",
+    "突破",
+    "走势"
+   ],
+   "hot_posts": [
+    {
+     "title": "平安银行上涨空间研究",
+     "url": "https://guba.eastmoney.com/news,000001,1799950716.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "平安银行",
+   "industry": "银行",
+   "post_mom": 0.0,
+   "score_agree": 79,
+   "score_breadth": 69,
+   "score_surge": 51,
+   "consensus_score": 65,
+   "rank": 17,
+   "rank_engagement": 45,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "603993",
+   "posts_24h": 71,
+   "clicks_24h": 25813,
+   "comments_24h": 130,
+   "authors": null,
+   "bull": 31,
+   "bear": 2,
+   "sentiment": "偏多",
+   "keywords": [
+    "刚果",
+    "回购",
+    "万元"
+   ],
+   "hot_posts": [
+    {
+     "title": "突发利好，63个龙头集体回购，这8个回购超过10亿，要反转吗",
+     "url": "https://guba.eastmoney.com/news,603993,1799927132.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "洛阳钼业",
+   "industry": "有色金属",
+   "post_mom": 0.0,
+   "score_agree": 94,
+   "score_breadth": 58,
+   "score_surge": 51,
+   "consensus_score": 65,
+   "rank": 18,
+   "rank_engagement": 29,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "601398",
+   "posts_24h": 73,
+   "clicks_24h": 25307,
+   "comments_24h": 208,
+   "authors": null,
+   "bull": 2,
+   "bear": 6,
+   "sentiment": "偏空",
+   "keywords": [
+    "科技",
+    "跌停",
+    "股息"
+   ],
+   "hot_posts": [
+    {
+     "title": "反弹！有效的策略就应该继续执行下去",
+     "url": "https://guba.eastmoney.com/news,601398,1800061052.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "工商银行",
+   "industry": "银行",
+   "post_mom": 0.0,
+   "score_agree": 75,
+   "score_breadth": 69,
+   "score_surge": 51,
+   "consensus_score": 64,
+   "rank": 19,
+   "rank_engagement": 30,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "002460",
+   "posts_24h": 71,
+   "clicks_24h": 13686,
+   "comments_24h": 99,
+   "authors": null,
+   "bull": 22,
+   "bear": 2,
+   "sentiment": "偏多",
+   "keywords": [
+    "回购",
+    "贷款",
+    "取得"
+   ],
+   "hot_posts": [
+    {
+     "title": "这段时间的行情相当极端，权衡之后，我清掉了手里全部的三只持仓。暂时离场不是放弃，",
+     "url": "https://guba.eastmoney.com/news,002460,1799767427.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "赣锋锂业",
+   "industry": "有色金属",
+   "post_mom": 0.0,
+   "score_agree": 92,
+   "score_breadth": 58,
+   "score_surge": 51,
+   "consensus_score": 64,
+   "rank": 20,
+   "rank_engagement": 42,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "600036",
+   "posts_24h": 73,
+   "clicks_24h": 40679,
+   "comments_24h": 195,
+   "authors": null,
+   "bull": 4,
+   "bear": 2,
+   "sentiment": "偏多",
+   "keywords": [
+    "科技",
+    "四大行",
+    "风险"
+   ],
+   "hot_posts": [
+    {
+     "title": "反弹！有效的策略就应该继续执行下去",
+     "url": "https://guba.eastmoney.com/news,600036,1800061052.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "招商银行",
+   "industry": "银行",
+   "post_mom": 0.0,
+   "score_agree": 67,
+   "score_breadth": 69,
+   "score_surge": 51,
+   "consensus_score": 62,
+   "rank": 21,
+   "rank_engagement": 22,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "603259",
+   "posts_24h": 73,
+   "clicks_24h": 53525,
+   "comments_24h": 189,
+   "authors": null,
+   "bull": 4,
+   "bear": 2,
+   "sentiment": "偏多",
+   "keywords": [
+    "科技",
+    "股票",
+    "持仓"
+   ],
+   "hot_posts": [
+    {
+     "title": "18只主动ETF上市，火速完成建仓，平均仓位超90%，持仓股明细曝光，重仓这些股",
+     "url": "https://guba.eastmoney.com/news,603259,1799860363.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "药明康德",
+   "industry": "医药生物",
+   "post_mom": 0.0,
+   "score_agree": 67,
+   "score_breadth": 69,
+   "score_surge": 51,
+   "consensus_score": 62,
+   "rank": 22,
+   "rank_engagement": 16,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "300750",
+   "posts_24h": 68,
+   "clicks_24h": 93142,
+   "comments_24h": 305,
+   "authors": null,
+   "bull": 11,
+   "bear": 0,
+   "sentiment": "偏多",
+   "keywords": [
+    "科技",
+    "创业板",
+    "指数"
+   ],
+   "hot_posts": [
+    {
+     "title": "18只主动ETF抱团重仓前20股：#茅台、#美的、#宁德居前三#ETF（编辑：李益文，张迎）",
+     "url": "https://guba.eastmoney.com/news,300750,1799895309.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "宁德时代",
+   "industry": "电力设备",
+   "post_mom": 0.0,
+   "score_agree": 100,
+   "score_breadth": 45,
+   "score_surge": 51,
+   "consensus_score": 61,
+   "rank": 23,
+   "rank_engagement": 8,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "000333",
+   "posts_24h": 69,
+   "clicks_24h": 112038,
+   "comments_24h": 169,
+   "authors": null,
+   "bull": 16,
+   "bear": 2,
+   "sentiment": "偏多",
+   "keywords": [
+    "ETF",
+    "主动",
+    "格力"
+   ],
+   "hot_posts": [
+    {
+     "title": "18只主动ETF抱团重仓前20股：#茅台、#美的、#宁德居前三#ETF（编辑：李益文，张迎）",
+     "url": "https://guba.eastmoney.com/news,000333,1799895309.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "美的集团",
+   "industry": "家用电器",
+   "post_mom": 0.0,
+   "score_agree": 89,
+   "score_breadth": 51,
+   "score_surge": 51,
+   "consensus_score": 60,
+   "rank": 24,
+   "rank_engagement": 7,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "600938",
+   "posts_24h": 73,
+   "clicks_24h": 12646,
+   "comments_24h": 105,
+   "authors": null,
+   "bull": 4,
+   "bear": 3,
+   "sentiment": "中性",
+   "keywords": [
+    "石油",
+    "ETF",
+    "科技"
+   ],
+   "hot_posts": [
+    {
+     "title": "港股通11月23日成交活跃股名单",
+     "url": "https://guba.eastmoney.com/news,600938,1800149617.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "中国海油",
+   "industry": "石油石化",
+   "post_mom": 0.0,
+   "score_agree": 57,
+   "score_breadth": 69,
+   "score_surge": 51,
+   "consensus_score": 60,
+   "rank": 25,
+   "rank_engagement": 44,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "600519",
+   "posts_24h": 72,
+   "clicks_24h": 174081,
+   "comments_24h": 226,
+   "authors": null,
+   "bull": 7,
+   "bear": 6,
+   "sentiment": "中性",
+   "keywords": [
+    "科技",
+    "白酒",
+    "ETF"
+   ],
+   "hot_posts": [
+    {
+     "title": "白酒行业大变天了！",
+     "url": "https://guba.eastmoney.com/news,600519,1800085146.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "贵州茅台",
+   "industry": "食品饮料",
+   "post_mom": 0.0,
+   "score_agree": 54,
+   "score_breadth": 62,
+   "score_surge": 51,
+   "consensus_score": 56,
+   "rank": 26,
+   "rank_engagement": 3,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "601012",
+   "posts_24h": 70,
+   "clicks_24h": 22955,
+   "comments_24h": 104,
+   "authors": null,
+   "bull": 17,
+   "bear": 9,
+   "sentiment": "偏多",
+   "keywords": [
+    "光伏",
+    "科技",
+    "涨停"
+   ],
+   "hot_posts": [
+    {
+     "title": "回购、调整募投计划，光伏向确定性要增长",
+     "url": "https://guba.eastmoney.com/news,601012,1800125291.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "隆基绿能",
+   "industry": "电力设备",
+   "post_mom": 0.0,
+   "score_agree": 65,
+   "score_breadth": 55,
+   "score_surge": 51,
+   "consensus_score": 56,
+   "rank": 27,
+   "rank_engagement": 34,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "600438",
+   "posts_24h": 67,
+   "clicks_24h": 35770,
+   "comments_24h": 137,
+   "authors": null,
+   "bull": 24,
+   "bear": 3,
+   "sentiment": "偏多",
+   "keywords": [
+    "回购",
+    "光伏",
+    "科技"
+   ],
+   "hot_posts": [
+    {
+     "title": "回购、调整募投计划，光伏向确定性要增长",
+     "url": "https://guba.eastmoney.com/news,600438,1800125291.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "通威股份",
+   "industry": "电力设备",
+   "post_mom": 0.0,
+   "score_agree": 89,
+   "score_breadth": 40,
+   "score_surge": 51,
+   "consensus_score": 56,
+   "rank": 28,
+   "rank_engagement": 23,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "601601",
+   "posts_24h": 69,
+   "clicks_24h": 14218,
+   "comments_24h": 64,
+   "authors": null,
+   "bull": 4,
+   "bear": 2,
+   "sentiment": "偏多",
+   "keywords": [
+    "科技",
+    "保险",
+    "下跌",
+    "板块"
+   ],
+   "hot_posts": [
+    {
+     "title": "首批18只主动ETF上市 持仓股明细曝光 茅台成第一大重仓股",
+     "url": "https://guba.eastmoney.com/news,601601,1799914595.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "中国太保",
+   "industry": "非银金融",
+   "post_mom": 0.0,
+   "score_agree": 67,
+   "score_breadth": 51,
+   "score_surge": 51,
+   "consensus_score": 55,
+   "rank": 29,
+   "rank_engagement": 40,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "600887",
+   "posts_24h": 68,
+   "clicks_24h": 26154,
+   "comments_24h": 221,
+   "authors": null,
+   "bull": 9,
+   "bear": 3,
+   "sentiment": "偏多",
+   "keywords": [
+    "科技",
+    "复盘",
+    "行情"
+   ],
+   "hot_posts": [
+    {
+     "title": "首批18只主动ETF上市 持仓股明细曝光 茅台成第一大重仓股",
+     "url": "https://guba.eastmoney.com/news,600887,1799914595.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "伊利股份",
+   "industry": "食品饮料",
+   "post_mom": 0.0,
+   "score_agree": 75,
+   "score_breadth": 45,
+   "score_surge": 51,
+   "consensus_score": 55,
+   "rank": 30,
+   "rank_engagement": 27,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "601857",
+   "posts_24h": 71,
+   "clicks_24h": 41271,
+   "comments_24h": 200,
+   "authors": null,
+   "bull": 6,
+   "bear": 5,
+   "sentiment": "中性",
+   "keywords": [
+    "跌停",
+    "开盘",
+    "涨停"
+   ],
+   "hot_posts": [
+    {
+     "title": "稳大盘 涨个股 行情开启吗",
+     "url": "https://guba.eastmoney.com/news,601857,1800043163.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "中国石油",
+   "industry": "石油石化",
+   "post_mom": 0.0,
+   "score_agree": 55,
+   "score_breadth": 58,
+   "score_surge": 51,
+   "consensus_score": 55,
+   "rank": 31,
+   "rank_engagement": 20,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "000568",
+   "posts_24h": 67,
+   "clicks_24h": 121247,
+   "comments_24h": 79,
+   "authors": null,
+   "bull": 12,
+   "bear": 4,
+   "sentiment": "偏多",
+   "keywords": [
+    "科技",
+    "白酒",
+    "回购"
+   ],
+   "hot_posts": [
+    {
+     "title": "白酒行业大变天了！",
+     "url": "https://guba.eastmoney.com/news,000568,1800085146.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "泸州老窖",
+   "industry": "食品饮料",
+   "post_mom": 0.0,
+   "score_agree": 75,
+   "score_breadth": 40,
+   "score_surge": 51,
+   "consensus_score": 53,
+   "rank": 32,
+   "rank_engagement": 6,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "601988",
+   "posts_24h": 63,
+   "clicks_24h": 13397,
+   "comments_24h": 61,
+   "authors": null,
+   "bull": 22,
+   "bear": 3,
+   "sentiment": "偏多",
+   "keywords": [
+    "股份",
+    "公司",
+    "回购",
+    "亿元",
+    "公告"
+   ],
+   "hot_posts": [
+    {
+     "title": "18只主动ETF火速完成建仓 重仓股曝光（附股）",
+     "url": "https://guba.eastmoney.com/news,601988,1799883799.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "中国银行",
+   "industry": "银行",
+   "post_mom": 0.0,
+   "score_agree": 88,
+   "score_breadth": 31,
+   "score_surge": 51,
+   "consensus_score": 52,
+   "rank": 33,
+   "rank_engagement": 43,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "000651",
+   "posts_24h": 65,
+   "clicks_24h": 13957,
+   "comments_24h": 171,
+   "authors": null,
+   "bull": 19,
+   "bear": 4,
+   "sentiment": "偏多",
+   "keywords": [
+    "分红",
+    "红利",
+    "大涨",
+    "美的"
+   ],
+   "hot_posts": [
+    {
+     "title": "重庆国资，湖北国资，厦门国资，还有董明珠的格力，累计投入了三百多亿，才搞成了今天",
+     "url": "https://guba.eastmoney.com/news,000651,1799889951.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "格力电器",
+   "industry": "家用电器",
+   "post_mom": 0.0,
+   "score_agree": 83,
+   "score_breadth": 33,
+   "score_surge": 51,
+   "consensus_score": 52,
+   "rank": 34,
+   "rank_engagement": 39,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "000858",
+   "posts_24h": 66,
+   "clicks_24h": 128081,
+   "comments_24h": 158,
+   "authors": null,
+   "bull": 14,
+   "bear": 4,
+   "sentiment": "偏多",
+   "keywords": [
+    "科技",
+    "白酒",
+    "反弹",
+    "回购"
+   ],
+   "hot_posts": [
+    {
+     "title": "白酒行业大变天了！",
+     "url": "https://guba.eastmoney.com/news,000858,1800085146.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "五粮液",
+   "industry": "食品饮料",
+   "post_mom": 0.0,
+   "score_agree": 78,
+   "score_breadth": 35,
+   "score_surge": 51,
+   "consensus_score": 51,
+   "rank": 35,
+   "rank_engagement": 5,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "601633",
+   "posts_24h": 69,
+   "clicks_24h": 54417,
+   "comments_24h": 187,
+   "authors": null,
+   "bull": 4,
+   "bear": 0,
+   "sentiment": "偏多",
+   "keywords": [
+    "东来",
+    "建军",
+    "许昌"
+   ],
+   "hot_posts": [
+    {
+     "title": "从第一跌到第九！魏建军自嘲：竞争对手都在嘲笑我们#魏建军#长城汽车",
+     "url": "https://guba.eastmoney.com/news,601633,1800113237.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "长城汽车",
+   "industry": "汽车",
+   "post_mom": 0.0,
+   "score_agree": 50,
+   "score_breadth": 51,
+   "score_surge": 51,
+   "consensus_score": 51,
+   "rank": 36,
+   "rank_engagement": 15,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "600276",
+   "posts_24h": 68,
+   "clicks_24h": 16129,
+   "comments_24h": 91,
+   "authors": null,
+   "bull": 9,
+   "bear": 6,
+   "sentiment": "中性",
+   "keywords": [
+    "板块",
+    "大盘",
+    "科技"
+   ],
+   "hot_posts": [
+    {
+     "title": "新药，正在掀翻牌桌",
+     "url": "https://guba.eastmoney.com/news,600276,1800060535.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "恒瑞医药",
+   "industry": "医药生物",
+   "post_mom": 0.0,
+   "score_agree": 60,
+   "score_breadth": 45,
+   "score_surge": 51,
+   "consensus_score": 51,
+   "rank": 37,
+   "rank_engagement": 37,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "600690",
+   "posts_24h": 66,
+   "clicks_24h": 14734,
+   "comments_24h": 124,
+   "authors": null,
+   "bull": 7,
+   "bear": 3,
+   "sentiment": "偏多",
+   "keywords": [
+    "家电",
+    "美的",
+    "科技"
+   ],
+   "hot_posts": [
+    {
+     "title": "科技那边热闹了，这三只今天各看各的",
+     "url": "https://guba.eastmoney.com/news,600690,1800208189.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "海尔智家",
+   "industry": "家用电器",
+   "post_mom": 0.0,
+   "score_agree": 70,
+   "score_breadth": 35,
+   "score_surge": 51,
+   "consensus_score": 49,
+   "rank": 38,
+   "rank_engagement": 38,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "600104",
+   "posts_24h": 60,
+   "clicks_24h": 9267,
+   "comments_24h": 142,
+   "authors": null,
+   "bull": 8,
+   "bear": 3,
+   "sentiment": "偏多",
+   "keywords": [
+    "股价",
+    "科技",
+    "涨停"
+   ],
+   "hot_posts": [
+    {
+     "title": "中国车企在39国销售份额超过日本车企",
+     "url": "https://guba.eastmoney.com/news,600104,1799903472.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "上汽集团",
+   "industry": "汽车",
+   "post_mom": 0.0,
+   "score_agree": 73,
+   "score_breadth": 29,
+   "score_surge": 51,
+   "consensus_score": 48,
+   "rank": 39,
+   "rank_engagement": 47,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "603501",
+   "posts_24h": 56,
+   "clicks_24h": 16838,
+   "comments_24h": 102,
+   "authors": null,
+   "bull": 5,
+   "bear": 1,
+   "sentiment": "偏多",
+   "keywords": [
+    "科技",
+    "天天",
+    "估计",
+    "融资"
+   ],
+   "hot_posts": [
+    {
+     "title": "一图速览 | 特斯拉FSD V15正式推送 高阶智驾概念再受关注",
+     "url": "https://guba.eastmoney.com/news,603501,1800065049.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "豪威集团",
+   "industry": "电子",
+   "post_mom": 0.0,
+   "score_agree": 83,
+   "score_breadth": 24,
+   "score_surge": 51,
+   "consensus_score": 48,
+   "rank": 40,
+   "rank_engagement": 35,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "600900",
+   "posts_24h": 67,
+   "clicks_24h": 33332,
+   "comments_24h": 180,
+   "authors": null,
+   "bull": 4,
+   "bear": 3,
+   "sentiment": "中性",
+   "keywords": [
+    "科技",
+    "股息",
+    "海南"
+   ],
+   "hot_posts": [
+    {
+     "title": "首批18只主动ETF上市 持仓股明细曝光 茅台成第一大重仓股",
+     "url": "https://guba.eastmoney.com/news,600900,1799914595.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "长江电力",
+   "industry": "公用事业",
+   "post_mom": 0.0,
+   "score_agree": 57,
+   "score_breadth": 40,
+   "score_surge": 51,
+   "consensus_score": 48,
+   "rank": 41,
+   "rank_engagement": 25,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "600941",
+   "posts_24h": 52,
+   "clicks_24h": 54821,
+   "comments_24h": 126,
+   "authors": null,
+   "bull": 6,
+   "bear": 1,
+   "sentiment": "偏多",
+   "keywords": [
+    "中国电信",
+    "电信"
+   ],
+   "hot_posts": [
+    {
+     "title": "AI芯片供应链收紧 国产超节点迎发展机遇窗口",
+     "url": "https://guba.eastmoney.com/news,600941,1800191963.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "中国移动",
+   "industry": "通信",
+   "post_mom": 0.0,
+   "score_agree": 86,
+   "score_breadth": 18,
+   "score_surge": 51,
+   "consensus_score": 47,
+   "rank": 42,
+   "rank_engagement": 14,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "600845",
+   "posts_24h": 47,
+   "clicks_24h": 2325,
+   "comments_24h": 34,
+   "authors": null,
+   "bull": 5,
+   "bear": 1,
+   "sentiment": "偏多",
+   "keywords": [
+    "机构",
+    "中标",
+    "机器人"
+   ],
+   "hot_posts": [
+    {
+     "title": "宝信软件（600845）：中标山东钢铁集团日照有限公司采购项目，中标金额为1434.05万元",
+     "url": "https://guba.eastmoney.com/news,600845,1799851013.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "宝信软件",
+   "industry": "计算机",
+   "post_mom": 0.0,
+   "score_agree": 83,
+   "score_breadth": 15,
+   "score_surge": 51,
+   "consensus_score": 45,
+   "rank": 43,
+   "rank_engagement": 52,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "601127",
+   "posts_24h": 55,
+   "clicks_24h": 41278,
+   "comments_24h": 133,
+   "authors": null,
+   "bull": 10,
+   "bear": 4,
+   "sentiment": "偏多",
+   "keywords": [
+    "问界",
+    "出来",
+    "机器人",
+    "公司"
+   ],
+   "hot_posts": [
+    {
+     "title": "11月23日报道，#问界M9车主高速开辅助驾驶熟睡。车主长途久睡车机仍保持智驾？客服：将进一步进行核实，暂时未核实到脱手检测是可以关闭的。#问界M9#开车睡觉#智能驾驶#脱手检测",
+     "url": "https://guba.eastmoney.com/news,601127,1799761430.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "赛力斯",
+   "industry": "汽车",
+   "post_mom": 0.0,
+   "score_agree": 71,
+   "score_breadth": 22,
+   "score_surge": 51,
+   "consensus_score": 44,
+   "rank": 44,
+   "rank_engagement": 21,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "600309",
+   "posts_24h": 59,
+   "clicks_24h": 6985,
+   "comments_24h": 48,
+   "authors": null,
+   "bull": 2,
+   "bear": 2,
+   "sentiment": "中性",
+   "keywords": [
+    "成立",
+    "矿业",
+    "注册资本"
+   ],
+   "hot_posts": [
+    {
+     "title": "远安兴华汇矿业有限公司成立注册资本40亿",
+     "url": "https://guba.eastmoney.com/news,600309,1799890815.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "万华化学",
+   "industry": "基础化工",
+   "post_mom": 0.0,
+   "score_agree": 50,
+   "score_breadth": 27,
+   "score_surge": 51,
+   "consensus_score": 41,
+   "rank": 45,
+   "rank_engagement": 49,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "000625",
+   "posts_24h": 57,
+   "clicks_24h": 34920,
+   "comments_24h": 171,
+   "authors": null,
+   "bull": 0,
+   "bear": 3,
+   "sentiment": "偏空",
+   "keywords": [
+    "科技",
+    "股价"
+   ],
+   "hot_posts": [
+    {
+     "title": "智驾产业链梳理",
+     "url": "https://guba.eastmoney.com/news,000625,1800102092.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "长安汽车",
+   "industry": "汽车",
+   "post_mom": 0.0,
+   "score_agree": 50,
+   "score_breadth": 25,
+   "score_surge": 51,
+   "consensus_score": 40,
+   "rank": 46,
+   "rank_engagement": 24,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "600886",
+   "posts_24h": 30,
+   "clicks_24h": 4629,
+   "comments_24h": 20,
+   "authors": null,
+   "bull": 2,
+   "bear": 7,
+   "sentiment": "偏空",
+   "keywords": [
+    "跌停",
+    "继续",
+    "分析"
+   ],
+   "hot_posts": [
+    {
+     "title": "持仓股分析:国投、华鲁、贵研、华特、广日、白云、广发、盐湖",
+     "url": "https://guba.eastmoney.com/news,600886,1800121881.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "国投电力",
+   "industry": "公用事业",
+   "post_mom": 0.0,
+   "score_agree": 78,
+   "score_breadth": 7,
+   "score_surge": 51,
+   "consensus_score": 40,
+   "rank": 47,
+   "rank_engagement": 50,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "601088",
+   "posts_24h": 51,
+   "clicks_24h": 23890,
+   "comments_24h": 70,
+   "authors": null,
+   "bull": 3,
+   "bear": 2,
+   "sentiment": "中性",
+   "keywords": [
+    "继续",
+    "指数",
+    "大盘"
+   ],
+   "hot_posts": [
+    {
+     "title": "首批18只主动ETF上市 持仓股明细曝光 茅台成第一大重仓股",
+     "url": "https://guba.eastmoney.com/news,601088,1799914595.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "中国神华",
+   "industry": "煤炭",
+   "post_mom": 0.0,
+   "score_agree": 60,
+   "score_breadth": 16,
+   "score_surge": 51,
+   "consensus_score": 39,
+   "rank": 48,
+   "rank_engagement": 32,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "002594",
+   "posts_24h": 53,
+   "clicks_24h": 59787,
+   "comments_24h": 392,
+   "authors": null,
+   "bull": 5,
+   "bear": 5,
+   "sentiment": "中性",
+   "keywords": [
+    "方程",
+    "个点",
+    "方向盘",
+    "路虎"
+   ],
+   "hot_posts": [
+    {
+     "title": "荷兰地方法院裁定Ti7在欧盟禁售禁产 比亚迪：强烈反对、将上诉",
+     "url": "https://guba.eastmoney.com/news,002594,1800110132.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "比亚迪",
+   "industry": "汽车",
+   "post_mom": 0.0,
+   "score_agree": 50,
+   "score_breadth": 20,
+   "score_surge": 51,
+   "consensus_score": 38,
+   "rank": 49,
+   "rank_engagement": 13,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "688111",
+   "posts_24h": 39,
+   "clicks_24h": 17112,
+   "comments_24h": 24,
+   "authors": null,
+   "bull": 1,
+   "bear": 0,
+   "sentiment": "偏多",
+   "keywords": [
+    "AI",
+    "板块",
+    "融资"
+   ],
+   "hot_posts": [
+    {
+     "title": "黄仁勋回归英伟达盘前大涨",
+     "url": "https://guba.eastmoney.com/news,688111,1800169127.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "金山办公",
+   "industry": "计算机",
+   "post_mom": 0.0,
+   "score_agree": 50,
+   "score_breadth": 13,
+   "score_surge": 51,
+   "consensus_score": 36,
+   "rank": 50,
+   "rank_engagement": 36,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "300760",
+   "posts_24h": 37,
+   "clicks_24h": 14268,
+   "comments_24h": 33,
+   "authors": null,
+   "bull": 1,
+   "bear": 1,
+   "sentiment": "中性",
+   "keywords": [
+    "资金",
+    "什么",
+    "大盘"
+   ],
+   "hot_posts": [
+    {
+     "title": "国产医疗器械路在何方：高端替代、出海、院外市场、新技术新产品",
+     "url": "https://guba.eastmoney.com/news,300760,1800063846.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "迈瑞医疗",
+   "industry": "医药生物",
+   "post_mom": 0.0,
+   "score_agree": 50,
+   "score_breadth": 11,
+   "score_surge": 51,
+   "consensus_score": 35,
+   "rank": 51,
+   "rank_engagement": 41,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "600000",
+   "posts_24h": 32,
+   "clicks_24h": 8757,
+   "comments_24h": 56,
+   "authors": null,
+   "bull": 2,
+   "bear": 1,
+   "sentiment": "偏多",
+   "keywords": [
+    "回调",
+    "风险"
+   ],
+   "hot_posts": [
+    {
+     "title": "20261123广西正和与债权人博弈解决方案！",
+     "url": "https://guba.eastmoney.com/news,600000,1800083607.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "浦发银行",
+   "industry": "银行",
+   "post_mom": 0.0,
+   "score_agree": 50,
+   "score_breadth": 9,
+   "score_surge": 51,
+   "consensus_score": 34,
+   "rank": 52,
+   "rank_engagement": 48,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "603288",
+   "posts_24h": 21,
+   "clicks_24h": 1923,
+   "comments_24h": 3,
+   "authors": null,
+   "bull": 1,
+   "bear": 0,
+   "sentiment": "偏多",
+   "keywords": [
+    "科技",
+    "融资",
+    "怎么"
+   ],
+   "hot_posts": [
+    {
+     "title": "中证全指食品权重股伊利股份、海天味业、双汇发展、安井食品股息率超3%",
+     "url": "https://guba.eastmoney.com/news,603288,1799866686.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "海天味业",
+   "industry": "食品饮料",
+   "post_mom": 0.0,
+   "score_agree": 50,
+   "score_breadth": 4,
+   "score_surge": 51,
+   "consensus_score": 32,
+   "rank": 53,
+   "rank_engagement": 55,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "000538",
+   "posts_24h": 22,
+   "clicks_24h": 2179,
+   "comments_24h": 14,
+   "authors": null,
+   "bull": 1,
+   "bear": 3,
+   "sentiment": "偏空",
+   "keywords": [
+    "反弹",
+    "科技",
+    "大跌",
+    "美股"
+   ],
+   "hot_posts": [
+    {
+     "title": "A股财经明日看点：",
+     "url": "https://guba.eastmoney.com/news,000538,1800133314.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "云南白药",
+   "industry": "医药生物",
+   "post_mom": 0.0,
+   "score_agree": 50,
+   "score_breadth": 5,
+   "score_surge": 51,
+   "consensus_score": 32,
+   "rank": 54,
+   "rank_engagement": 53,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  },
+  {
+   "code": "601225",
+   "posts_24h": 13,
+   "clicks_24h": 1964,
+   "comments_24h": 5,
+   "authors": null,
+   "bull": 0,
+   "bear": 0,
+   "sentiment": "中性",
+   "keywords": [
+    "公告",
+    "万向",
+    "钱潮"
+   ],
+   "hot_posts": [
+    {
+     "title": "11.23收评：失而复得 放量反抽、陕西煤业、万向钱潮",
+     "url": "https://guba.eastmoney.com/news,601225,1800068954.html",
+     "click": 0,
+     "comment": 0
+    }
+   ],
+   "stances": {
+    "buy": 0,
+    "sell": 0,
+    "hold": 0,
+    "watch": 0
+   },
+   "stance_unknown": [],
+   "stance_titles": [],
+   "stale": true,
+   "stale_ts": "2026-11-24 08:37",
+   "name": "陕西煤业",
+   "industry": "煤炭",
+   "post_mom": 0.0,
+   "score_agree": 50,
+   "score_breadth": 2,
+   "score_surge": 51,
+   "consensus_score": 31,
+   "rank": 55,
+   "rank_engagement": 54,
+   "focus": null,
+   "driver": null,
+   "stance": {
+    "买入": 0,
+    "卖出": 0,
+    "持有": 0,
+    "观望": 0
+   },
+   "stance_total": 0
+  }
+ ],
+ "industries": [
+  {
+   "industry": "机械设备",
+   "stocks": 1,
+   "posts": 77,
+   "clicks": 9727,
+   "comments": 122,
+   "bull": 7,
+   "bear": 3,
+   "codes": [
+    "600031"
+   ],
+   "avg_score": 73,
+   "top": [
+    {
+     "name": "三一重工",
+     "score": 73,
+     "focus": null
+    }
+   ],
+   "reason": "三一重工(73分)"
+  },
+  {
+   "industry": "有色金属",
+   "stocks": 4,
+   "posts": 291,
+   "clicks": 256245,
+   "comments": 517,
+   "bull": 80,
+   "bear": 8,
+   "codes": [
+    "601899",
+    "603993",
+    "600547",
+    "002460"
+   ],
+   "avg_score": 69,
+   "top": [
+    {
+     "name": "紫金矿业",
+     "score": 76,
+     "focus": null
+    },
+    {
+     "name": "山东黄金",
+     "score": 72,
+     "focus": null
+    },
+    {
+     "name": "洛阳钼业",
+     "score": 65,
+     "focus": null
+    }
+   ],
+   "reason": "紫金矿业(76分)"
+  },
+  {
+   "industry": "通信",
+   "stocks": 5,
+   "posts": 354,
+   "clicks": 1012033,
+   "comments": 2888,
+   "bull": 66,
+   "bear": 10,
+   "codes": [
+    "300308",
+    "600941",
+    "601728",
+    "000063",
+    "300502"
+   ],
+   "avg_score": 68,
+   "top": [
+    {
+     "name": "中际旭创",
+     "score": 80,
+     "focus": null
+    },
+    {
+     "name": "新易盛",
+     "score": 77,
+     "focus": null
+    },
+    {
+     "name": "中兴通讯",
+     "score": 69,
+     "focus": null
+    }
+   ],
+   "reason": "中际旭创(80分)"
+  },
+  {
+   "industry": "电子",
+   "stocks": 4,
+   "posts": 280,
+   "clicks": 155980,
+   "comments": 642,
+   "bull": 61,
+   "bear": 11,
+   "codes": [
+    "002475",
+    "000725",
+    "603501",
+    "002371"
+   ],
+   "avg_score": 66,
+   "top": [
+    {
+     "name": "京东方A",
+     "score": 74,
+     "focus": null
+    },
+    {
+     "name": "北方华创",
+     "score": 74,
+     "focus": null
+    },
+    {
+     "name": "立讯精密",
+     "score": 70,
+     "focus": null
+    }
+   ],
+   "reason": "京东方A(74分)"
+  },
+  {
+   "industry": "非银金融",
+   "stocks": 4,
+   "posts": 292,
+   "clicks": 127905,
+   "comments": 833,
+   "bull": 46,
+   "bear": 23,
+   "codes": [
+    "601318",
+    "600030",
+    "300059",
+    "601601"
+   ],
+   "avg_score": 66,
+   "top": [
+    {
+     "name": "东方财富",
+     "score": 72,
+     "focus": null
+    },
+    {
+     "name": "中信证券",
+     "score": 69,
+     "focus": null
+    },
+    {
+     "name": "中国平安",
+     "score": 66,
+     "focus": null
+    }
+   ],
+   "reason": "东方财富(72分)"
+  },
+  {
+   "industry": "电力设备",
+   "stocks": 4,
+   "posts": 279,
+   "clicks": 198123,
+   "comments": 725,
+   "bull": 73,
+   "bear": 15,
+   "codes": [
+    "300750",
+    "601012",
+    "300274",
+    "600438"
+   ],
+   "avg_score": 61,
+   "top": [
+    {
+     "name": "阳光电源",
+     "score": 72,
+     "focus": null
+    },
+    {
+     "name": "宁德时代",
+     "score": 61,
+     "focus": null
+    },
+    {
+     "name": "隆基绿能",
+     "score": 56,
+     "focus": null
+    }
+   ],
+   "reason": "阳光电源(72分)"
+  },
+  {
+   "industry": "计算机",
+   "stocks": 4,
+   "posts": 238,
+   "clicks": 54936,
+   "comments": 210,
+   "bull": 34,
+   "bear": 5,
+   "codes": [
+    "002230",
+    "600588",
+    "688111",
+    "600845"
+   ],
+   "avg_score": 58,
+   "top": [
+    {
+     "name": "科大讯飞",
+     "score": 78,
+     "focus": null
+    },
+    {
+     "name": "用友网络",
+     "score": 75,
+     "focus": null
+    },
+    {
+     "name": "宝信软件",
+     "score": 45,
+     "focus": null
+    }
+   ],
+   "reason": "科大讯飞(78分)"
+  },
+  {
+   "industry": "石油石化",
+   "stocks": 2,
+   "posts": 144,
+   "clicks": 53917,
+   "comments": 305,
+   "bull": 10,
+   "bear": 8,
+   "codes": [
+    "600938",
+    "601857"
+   ],
+   "avg_score": 58,
+   "top": [
+    {
+     "name": "中国海油",
+     "score": 60,
+     "focus": null
+    },
+    {
+     "name": "中国石油",
+     "score": 55,
+     "focus": null
+    }
+   ],
+   "reason": "中国海油(60分)"
+  },
+  {
+   "industry": "银行",
+   "stocks": 5,
+   "posts": 314,
+   "clicks": 98625,
+   "comments": 674,
+   "bull": 41,
+   "bear": 15,
+   "codes": [
+    "000001",
+    "600036",
+    "601398",
+    "601988",
+    "600000"
+   ],
+   "avg_score": 55,
+   "top": [
+    {
+     "name": "平安银行",
+     "score": 65,
+     "focus": null
+    },
+    {
+     "name": "工商银行",
+     "score": 64,
+     "focus": null
+    },
+    {
+     "name": "招商银行",
+     "score": 62,
+     "focus": null
+    }
+   ],
+   "reason": "平安银行(65分)"
+  },
+  {
+   "industry": "家用电器",
+   "stocks": 3,
+   "posts": 200,
+   "clicks": 140729,
+   "comments": 464,
+   "bull": 42,
+   "bear": 9,
+   "codes": [
+    "000333",
+    "000651",
+    "600690"
+   ],
+   "avg_score": 54,
+   "top": [
+    {
+     "name": "美的集团",
+     "score": 60,
+     "focus": null
+    },
+    {
+     "name": "格力电器",
+     "score": 52,
+     "focus": null
+    },
+    {
+     "name": "海尔智家",
+     "score": 49,
+     "focus": null
+    }
+   ],
+   "reason": "美的集团(60分)"
+  },
+  {
+   "industry": "食品饮料",
+   "stocks": 5,
+   "posts": 294,
+   "clicks": 451486,
+   "comments": 687,
+   "bull": 43,
+   "bear": 17,
+   "codes": [
+    "600519",
+    "000858",
+    "000568",
+    "600887",
+    "603288"
+   ],
+   "avg_score": 49,
+   "top": [
+    {
+     "name": "贵州茅台",
+     "score": 56,
+     "focus": null
+    },
+    {
+     "name": "伊利股份",
+     "score": 55,
+     "focus": null
+    },
+    {
+     "name": "泸州老窖",
+     "score": 53,
+     "focus": null
+    }
+   ],
+   "reason": "贵州茅台(56分)"
+  },
+  {
+   "industry": "医药生物",
+   "stocks": 4,
+   "posts": 200,
+   "clicks": 86101,
+   "comments": 327,
+   "bull": 15,
+   "bear": 12,
+   "codes": [
+    "600276",
+    "603259",
+    "300760",
+    "000538"
+   ],
+   "avg_score": 45,
+   "top": [
+    {
+     "name": "药明康德",
+     "score": 62,
+     "focus": null
+    },
+    {
+     "name": "恒瑞医药",
+     "score": 51,
+     "focus": null
+    },
+    {
+     "name": "迈瑞医疗",
+     "score": 35,
+     "focus": null
+    }
+   ],
+   "reason": "药明康德(62分)"
+  },
+  {
+   "industry": "汽车",
+   "stocks": 5,
+   "posts": 294,
+   "clicks": 199669,
+   "comments": 1025,
+   "bull": 27,
+   "bear": 15,
+   "codes": [
+    "002594",
+    "601127",
+    "600104",
+    "000625",
+    "601633"
+   ],
+   "avg_score": 44,
+   "top": [
+    {
+     "name": "长城汽车",
+     "score": 51,
+     "focus": null
+    },
+    {
+     "name": "上汽集团",
+     "score": 48,
+     "focus": null
+    },
+    {
+     "name": "赛力斯",
+     "score": 44,
+     "focus": null
+    }
+   ],
+   "reason": "长城汽车(51分)"
+  },
+  {
+   "industry": "公用事业",
+   "stocks": 2,
+   "posts": 97,
+   "clicks": 37961,
+   "comments": 200,
+   "bull": 6,
+   "bear": 10,
+   "codes": [
+    "600900",
+    "600886"
+   ],
+   "avg_score": 44,
+   "top": [
+    {
+     "name": "长江电力",
+     "score": 48,
+     "focus": null
+    },
+    {
+     "name": "国投电力",
+     "score": 40,
+     "focus": null
+    }
+   ],
+   "reason": "长江电力(48分)"
+  },
+  {
+   "industry": "基础化工",
+   "stocks": 1,
+   "posts": 59,
+   "clicks": 6985,
+   "comments": 48,
+   "bull": 2,
+   "bear": 2,
+   "codes": [
+    "600309"
+   ],
+   "avg_score": 41,
+   "top": [
+    {
+     "name": "万华化学",
+     "score": 41,
+     "focus": null
+    }
+   ],
+   "reason": "万华化学(41分)"
+  },
+  {
+   "industry": "煤炭",
+   "stocks": 2,
+   "posts": 64,
+   "clicks": 25854,
+   "comments": 75,
+   "bull": 3,
+   "bear": 2,
+   "codes": [
+    "601088",
+    "601225"
+   ],
+   "avg_score": 35,
+   "top": [
+    {
+     "name": "中国神华",
+     "score": 39,
+     "focus": null
+    },
+    {
+     "name": "陕西煤业",
+     "score": 31,
+     "focus": null
+    }
+   ],
+   "reason": "中国神华(39分)"
+  }
+ ],
+ "anomalies": []
+}
